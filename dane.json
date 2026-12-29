@@ -1,7 +1,7 @@
 {
  "format": "kroniki-cosmere",
  "version": 1,
- "updated": 1798570103875,
+ "updated": 1798571160273,
  "config": {
   "people": [
    {
@@ -584,6 +584,8 @@
    ],
    "plD": "2017 r. w \"Bezkres Magii\"",
    "enD": "2006 r.",
+   "o0": true,
+   "o1": true,
    "id": "n1798548254424"
   },
   {
@@ -596,6 +598,8 @@
    ],
    "plD": "2017 r. w \"Bezkres Magii\"",
    "enD": "2011 r.",
+   "o0": true,
+   "o1": true,
    "id": "n1798548374605"
   },
   {
@@ -623,6 +627,8 @@
    ],
    "plD": "2017 r. w \"Bezkres Magii\"",
    "enD": "2013 r.",
+   "o0": true,
+   "o1": true,
    "id": "n1798548488909"
   },
   {
@@ -635,6 +641,8 @@
    ],
    "plD": "2017 r. w \"Bezkres Magii\"",
    "enD": "2014 r.",
+   "o0": true,
+   "o1": true,
    "id": "n1798548536691"
   },
   {
@@ -647,6 +655,8 @@
    ],
    "plD": "2017 r. w \"Bezkres Magii\"",
    "enD": "2014 r.",
+   "o0": true,
+   "o1": true,
    "id": "n1798548567021"
   },
   {
@@ -659,6 +669,8 @@
    ],
    "plD": "2017 r. w \"Bezkres Magii\"",
    "enD": "2016 r.",
+   "o0": true,
+   "o1": true,
    "id": "n1798548706705"
   },
   {
