@@ -1,7 +1,7 @@
 {
  "format": "kroniki-cosmere",
  "version": 1,
- "updated": 1798545513700,
+ "updated": 1798554088727,
  "config": {
   "people": [
    {
@@ -23,6 +23,26 @@
   ],
   "worlds": [
    {
+    "id": "x1798544643956",
+    "name": "Taldain",
+    "color": "#e8be4a"
+   },
+   {
+    "id": "x1798544643623",
+    "name": "Sel",
+    "color": "#87ae4b"
+   },
+   {
+    "id": "x1798544643201",
+    "name": "Scadrial",
+    "color": "#c2604a"
+   },
+   {
+    "id": "x1798544642839",
+    "name": "Roshar",
+    "color": "#3f9fe0"
+   },
+   {
     "id": "x1798544638105",
     "name": "Ashyn",
     "color": "#adb45b"
@@ -31,6 +51,26 @@
     "id": "x1798544640330",
     "name": "Braize",
     "color": "#70263e"
+   },
+   {
+    "id": "x1798544642440",
+    "name": "Nalthis",
+    "color": "#e14e97"
+   },
+   {
+    "id": "x1798544644342",
+    "name": "Threnody",
+    "color": "#2b414f"
+   },
+   {
+    "id": "x1798554046386",
+    "name": "Miral",
+    "color": "#9c416e"
+   },
+   {
+    "id": "x1798544642157",
+    "name": "Lumar",
+    "color": "#238957"
    },
    {
     "id": "x1798544640790",
@@ -43,49 +83,14 @@
     "color": "#4c4169"
    },
    {
-    "id": "x1798544641520",
-    "name": "First of the Sun",
-    "color": "#2e8b73"
-   },
-   {
     "id": "x1798544641795",
     "name": "Komashi",
     "color": "#8f5bb5"
    },
    {
-    "id": "x1798544642157",
-    "name": "Lumar",
-    "color": "#238957"
-   },
-   {
-    "id": "x1798544642440",
-    "name": "Nalthis",
-    "color": "#e14e97"
-   },
-   {
-    "id": "x1798544642839",
-    "name": "Roshar",
-    "color": "#3f9fe0"
-   },
-   {
-    "id": "x1798544643201",
-    "name": "Scadrial",
-    "color": "#c2604a"
-   },
-   {
-    "id": "x1798544643623",
-    "name": "Sel",
-    "color": "#87ae4b"
-   },
-   {
-    "id": "x1798544643956",
-    "name": "Taldain",
-    "color": "#e8be4a"
-   },
-   {
-    "id": "x1798544644342",
-    "name": "Threnody",
-    "color": "#2b414f"
+    "id": "x1798544641520",
+    "name": "First of the Sun",
+    "color": "#2e8b73"
    },
    {
     "id": "x1798544644730",
@@ -171,7 +176,9 @@
    "langEn": "Tytuły: Angielskie",
    "sortPub": "Kolejność wg. wydawania",
    "sortChr": "Kolejność wg. chronologii",
-   "mapAll": "Cała mapa"
+   "mapAll": "Cała mapa",
+   "released": "wydano w",
+   "expected": "oczekiwane w"
   },
   "look": {
    "bg": "#0d1124",
@@ -181,8 +188,622 @@
   }
  },
  "order": {
-  "pub": [],
-  "chr": []
+  "pub": [
+   "n1798546374845",
+   "n1798548254424",
+   "n1798546658358",
+   "n1798546754746",
+   "n1798546797863",
+   "n1798547071166",
+   "n1798547171306",
+   "n1798547202603",
+   "n1798548374605",
+   "n1798548438009",
+   "n1798548488909",
+   "n1798547240834",
+   "n1798548536691",
+   "n1798548567021",
+   "n1798547358805",
+   "n1798547407393",
+   "n1798548706705",
+   "n1798549116846",
+   "n1798548741012",
+   "n1798547447078",
+   "n1798549388034",
+   "n1798549151775",
+   "n1798549168879",
+   "n1798549400741",
+   "n1798548833511",
+   "n1798547545397",
+   "n1798547571818",
+   "n1798547690057",
+   "n1798547715967",
+   "n1798547765933",
+   "n1798549421170",
+   "n1798549479855",
+   "n1798548916634",
+   "n1798548963669",
+   "n1798547823652",
+   "n1798547855206",
+   "n1798549499173",
+   "n1798549561271",
+   "n1798547954558",
+   "n1798549607851",
+   "n1798549632150",
+   "n1798548991355",
+   "n1798549650993",
+   "n1798549879227",
+   "n1798549924101"
+  ],
+  "chr": [
+   "n1798549116846",
+   "n1798549151775",
+   "n1798549168879",
+   "n1798546374845",
+   "n1798548254424",
+   "n1798548438009",
+   "n1798548374605",
+   "n1798546658358",
+   "n1798549388034",
+   "n1798549421170",
+   "n1798546754746",
+   "n1798549632150",
+   "n1798546797863",
+   "n1798549607851",
+   "n1798548706705",
+   "n1798547071166",
+   "n1798548488909",
+   "n1798547171306",
+   "n1798547240834",
+   "n1798548916634",
+   "n1798548963669",
+   "n1798549479855",
+   "n1798549400741",
+   "n1798548741012",
+   "n1798547447078",
+   "n1798549650993",
+   "n1798549499173",
+   "n1798548833511",
+   "n1798547545397",
+   "n1798547823652",
+   "n1798547202603",
+   "n1798548567021",
+   "n1798547358805",
+   "n1798547407393",
+   "n1798547571818",
+   "n1798547954558",
+   "n1798548991355",
+   "n1798547690057",
+   "n1798547765933",
+   "n1798547715967",
+   "n1798548536691",
+   "n1798547855206",
+   "n1798549561271",
+   "n1798549879227",
+   "n1798549924101"
+  ]
  },
- "items": []
+ "items": [
+  {
+   "pl": "Elantris",
+   "en": "Elantris",
+   "type": "Książka",
+   "world": "x1798544643623",
+   "worlds": [
+    "x1798544643623"
+   ],
+   "plD": "2007 r.",
+   "enD": "2005 r.",
+   "id": "n1798546374845"
+  },
+  {
+   "pl": "Z Mgły Zrodzony",
+   "en": "Mistborn: The Final Empire",
+   "type": "Książka",
+   "world": "x1798544643201",
+   "worlds": [
+    "x1798544643201"
+   ],
+   "plD": "2008 r.",
+   "enD": "2006 r.",
+   "kw": "",
+   "id": "n1798546658358"
+  },
+  {
+   "pl": "Studnia Wstąpienia",
+   "en": "The Well of Ascension",
+   "type": "Książka",
+   "world": "x1798544643201",
+   "worlds": [
+    "x1798544643201"
+   ],
+   "plD": "2010 r.",
+   "enD": "2007 r.",
+   "id": "n1798546754746"
+  },
+  {
+   "pl": "Bohater Wieków",
+   "en": "The Hero of Ages",
+   "type": "Książka",
+   "world": "x1798544643201",
+   "worlds": [
+    "x1798544643201"
+   ],
+   "plD": "2011 r.",
+   "enD": "2008 r.",
+   "id": "n1798546797863"
+  },
+  {
+   "pl": "Rozjemca",
+   "en": "Warbreaker",
+   "type": "Książka",
+   "world": "x1798544642440",
+   "worlds": [
+    "x1798544642440"
+   ],
+   "plD": "2010 r.",
+   "enD": "2009 r.",
+   "id": "n1798547071166"
+  },
+  {
+   "pl": "Droga Królów",
+   "en": "The Way of Kings",
+   "type": "Książka",
+   "world": "x1798544642839",
+   "worlds": [
+    "x1798544642839"
+   ],
+   "plD": "2014 r.",
+   "enD": "2010 r.",
+   "id": "n1798547171306"
+  },
+  {
+   "pl": "Stop Prawa",
+   "en": "The Alloy of Law",
+   "type": "Książka",
+   "world": "x1798544643201",
+   "worlds": [
+    "x1798544643201"
+   ],
+   "plD": "2012 r.",
+   "enD": "2011 r.",
+   "id": "n1798547202603"
+  },
+  {
+   "pl": "Słowa Światłości",
+   "en": "Words of Radiance",
+   "type": "Książka",
+   "world": "x1798544642839",
+   "worlds": [
+    "x1798544642839"
+   ],
+   "plD": "2014 r.",
+   "enD": "2014 r.",
+   "id": "n1798547240834"
+  },
+  {
+   "pl": "Cienie Tożsamości",
+   "en": "Shadows of Self",
+   "type": "Książka",
+   "world": "x1798544643201",
+   "worlds": [
+    "x1798544643201"
+   ],
+   "plD": "2016 r.",
+   "enD": "2015 r.",
+   "id": "n1798547358805"
+  },
+  {
+   "pl": "Żałobne Opaski",
+   "en": "The Bands of Mourning",
+   "type": "Książka",
+   "world": "x1798544643201",
+   "worlds": [
+    "x1798544643201"
+   ],
+   "plD": "2016 r.",
+   "enD": "2016 r.",
+   "id": "n1798547407393"
+  },
+  {
+   "pl": "Dawca Przysięgi",
+   "en": "Oathbringer",
+   "type": "Książka",
+   "world": "x1798544642839",
+   "worlds": [
+    "x1798544642839"
+   ],
+   "plD": "2017 i 2018 r.",
+   "enD": "2017 r.",
+   "id": "n1798547447078"
+  },
+  {
+   "pl": "Rytm Wojny",
+   "en": "Rhythm of War",
+   "type": "Książka",
+   "world": "x1798544642839",
+   "worlds": [
+    "x1798544642839",
+    "x1798544638105",
+    "x1798544640330"
+   ],
+   "plD": "2021 i 2021 r.",
+   "enD": "2020 r.",
+   "id": "n1798547545397"
+  },
+  {
+   "pl": "Zaginiony Metal",
+   "en": "The Lost Metal",
+   "type": "Książka",
+   "world": "x1798544643201",
+   "worlds": [
+    "x1798544643201"
+   ],
+   "plD": "2022 r.",
+   "enD": "2022 r.",
+   "id": "n1798547571818"
+  },
+  {
+   "pl": "Warkocz ze Szmaragdowego Morza",
+   "en": "Tress of the Emerald Sea",
+   "type": "Książka",
+   "world": "x1798544642157",
+   "worlds": [
+    "x1798544642157"
+   ],
+   "plD": "2023 r.",
+   "enD": "2023 r.",
+   "id": "n1798547690057"
+  },
+  {
+   "pl": "Yumi i Malarz Koszmarów",
+   "en": "Yumi and the Nightmare Painter",
+   "type": "Książka",
+   "world": "x1798544641795",
+   "worlds": [
+    "x1798544641795",
+    "x1798544644730"
+   ],
+   "plD": "2023 r.",
+   "enD": "2023 r.",
+   "id": "n1798547715967"
+  },
+  {
+   "pl": "Słoneczny Mąż",
+   "en": "The Sunlit Man",
+   "type": "Książka",
+   "world": "x1798544640790",
+   "worlds": [
+    "x1798544640790",
+    "x1798544642839"
+   ],
+   "plD": "2023 r.",
+   "enD": "2023 r.",
+   "id": "n1798547765933"
+  },
+  {
+   "pl": "Wiatr i Prawda",
+   "en": "Wind and Truth",
+   "type": "Książka",
+   "world": "x1798544642839",
+   "worlds": [
+    "x1798544642839",
+    "x1798544638105",
+    "x1798544640330",
+    "x1798544643201"
+   ],
+   "plD": "2025 i 2025 r.",
+   "enD": "2024 r.",
+   "id": "n1798547823652"
+  },
+  {
+   "pl": "Wyspy Ciemnożaru",
+   "en": "Isles of the Emberdark",
+   "type": "Książka",
+   "world": "x1798544641520",
+   "worlds": [
+    "x1798544641520"
+   ],
+   "plX": "2027 r.",
+   "enD": "2026 r.",
+   "id": "n1798547855206"
+  },
+  {
+   "en": "The Fires of December",
+   "type": "Książka",
+   "world": "x1798554046386",
+   "worlds": [
+    "x1798554046386"
+   ],
+   "enD": "2026 r.",
+   "id": "n1798547954558"
+  },
+  {
+   "pl": "Nadzieja Elantris",
+   "en": "The Hope of Elantris",
+   "type": "Nowela",
+   "world": "x1798544643623",
+   "worlds": [
+    "x1798544643623"
+   ],
+   "plD": "2017 r. w \"Bezkres Magii\"",
+   "enD": "2006 r.",
+   "id": "n1798548254424"
+  },
+  {
+   "pl": "Jedenasty Metal",
+   "en": "The Eleventh Metal",
+   "type": "Nowela",
+   "world": "x1798544643201",
+   "worlds": [
+    "x1798544643201"
+   ],
+   "plD": "2017 r. w \"Bezkres Magii\"",
+   "enD": "2011 r.",
+   "id": "n1798548374605"
+  },
+  {
+   "pl": "Dusza Cesarza",
+   "en": "The Emperor's Soul",
+   "type": "Nowela",
+   "world": "x1798544643623",
+   "worlds": [
+    "x1798544643623"
+   ],
+   "plD": "2016 r. oraz 2017 r. w \"Bezkres Magii\"",
+   "enD": "2012 r.",
+   "id": "n1798548438009"
+  },
+  {
+   "pl": "Cienie dla Ciszy w Lasach Piekła",
+   "en": "Shadows for Silence in the Forests of Hell",
+   "type": "Nowela",
+   "world": "x1798544644342",
+   "worlds": [
+    "x1798544644342"
+   ],
+   "plD": "2017 r. w \"Bezkres Magii\"",
+   "enD": "2013 r.",
+   "id": "n1798548488909"
+  },
+  {
+   "pl": "Szósty ze Zmierzchu",
+   "en": "Sixth of the Dusk",
+   "type": "Nowela",
+   "world": "x1798544641520",
+   "worlds": [
+    "x1798544641520"
+   ],
+   "plD": "2017 r. w \"Bezkres Magii\"",
+   "enD": "2014 r.",
+   "id": "n1798548536691"
+  },
+  {
+   "pl": "Allomanta Jak i Czeluście Eltanii",
+   "en": "Allomancer Jak and the Pits of Eltania",
+   "type": "Nowela",
+   "world": "x1798544643201",
+   "worlds": [
+    "x1798544643201"
+   ],
+   "plD": "2017 r. w \"Bezkres Magii\"",
+   "enD": "2014 r.",
+   "id": "n1798548567021"
+  },
+  {
+   "pl": "Z Mgły Zrodzony: Tajna Historia",
+   "en": "Mistborn: Secret History",
+   "type": "Nowela",
+   "world": "x1798544643201",
+   "worlds": [
+    "x1798544643201"
+   ],
+   "plD": "2017 r. w \"Bezkres Magii\"",
+   "enD": "2016 r.",
+   "id": "n1798548706705"
+  },
+  {
+   "pl": "Tancerka Krawędzi",
+   "en": "Edgedancer",
+   "type": "Nowela",
+   "world": "x1798544642839",
+   "worlds": [
+    "x1798544642839"
+   ],
+   "plD": "2021 r. oraz 2017 r. w \"Bezkres Magii\"",
+   "enD": "2016 r.",
+   "id": "n1798548741012"
+  },
+  {
+   "pl": "Odprysk Świtu",
+   "en": "Dawnshard",
+   "type": "Nowela",
+   "world": "x1798544642839",
+   "worlds": [
+    "x1798544642839"
+   ],
+   "plD": "2021 r.",
+   "enD": "2020 r.",
+   "id": "n1798548833511"
+  },
+  {
+   "en": "Elsecaller",
+   "type": "Nowela",
+   "world": "x1798544642839",
+   "worlds": [
+    "x1798544642839"
+   ],
+   "enD": "2024 r. (Story Deck)",
+   "id": "n1798548916634"
+  },
+  {
+   "en": "King Lopen the First of Alethkar",
+   "type": "Nowela",
+   "world": "x1798544642839",
+   "worlds": [
+    "x1798544642839"
+   ],
+   "enD": "2024 r. (Story Deck)",
+   "id": "n1798548963669"
+  },
+  {
+   "en": "A Demon Ethnography",
+   "type": "Nowela",
+   "world": "x1798554046386",
+   "worlds": [
+    "x1798554046386"
+   ],
+   "enD": "2026 r.",
+   "id": "n1798548991355"
+  },
+  {
+   "pl": "Biały Piasek, Tom 1",
+   "en": "White Sand, Vol. 1",
+   "type": "Komiks",
+   "world": "x1798544643956",
+   "worlds": [
+    "x1798544643956"
+   ],
+   "plD": "2017 r.",
+   "enD": "2016 r.",
+   "id": "n1798549116846"
+  },
+  {
+   "pl": "Biały Piasek, Tom 2",
+   "en": "White Sand, Vol. 2",
+   "type": "Komiks",
+   "world": "x1798544643956",
+   "worlds": [
+    "x1798544643956"
+   ],
+   "plD": "2018 r.",
+   "enD": "2018 r.",
+   "id": "n1798549151775"
+  },
+  {
+   "pl": "Biały Piasek, Tom 3",
+   "en": "White Sand, Vol. 3",
+   "type": "Komiks",
+   "world": "x1798544643956",
+   "worlds": [
+    "x1798544643956"
+   ],
+   "plD": "2021 r.",
+   "enD": "2019 r.",
+   "id": "n1798549168879"
+  },
+  {
+   "en": "Mistborn: House War",
+   "type": "Gra",
+   "world": "x1798544643201",
+   "worlds": [
+    "x1798544643201"
+   ],
+   "enD": "2017 r.",
+   "id": "n1798549388034"
+  },
+  {
+   "en": "Call to Adventure: The Stormlight Archive",
+   "type": "Gra",
+   "world": "x1798544642839",
+   "worlds": [
+    "x1798544642839"
+   ],
+   "enD": "2020 r.",
+   "id": "n1798549400741"
+  },
+  {
+   "pl": "Mistborn: Z Mgły Zrodzony",
+   "en": "Mistborn: The Deckbuilding Game",
+   "type": "Gra",
+   "world": "x1798544643201",
+   "worlds": [
+    "x1798544643201"
+   ],
+   "plD": "2025 r.",
+   "enD": "2024 r. ",
+   "id": "n1798549421170"
+  },
+  {
+   "en": "Story Deck: Stormlight Lost Tales",
+   "type": "Gra",
+   "world": "x1798544642839",
+   "worlds": [
+    "x1798544642839"
+   ],
+   "enD": "2024 r.",
+   "id": "n1798549479855"
+  },
+  {
+   "pl": "Cosmere RPG: Archiwum Burzowego Światła",
+   "en": "Cosmere RPG: Stormlight",
+   "type": "Gra",
+   "world": "x1798544642839",
+   "worlds": [
+    "x1798544642839"
+   ],
+   "plD": "2026 r.",
+   "enD": "2025 r.",
+   "id": "n1798549499173"
+  },
+  {
+   "en": "Shards of Creation",
+   "type": "Gra",
+   "world": "x1798544645453",
+   "worlds": [
+    "x1798544645453"
+   ],
+   "enD": "2026 r.",
+   "id": "n1798549561271"
+  },
+  {
+   "en": "Cosmere RPG: Mistborn",
+   "type": "Gra",
+   "world": "x1798544643201",
+   "worlds": [
+    "x1798544643201"
+   ],
+   "enD": "2026 r.",
+   "id": "n1798549607851"
+  },
+  {
+   "en": "Mistborn: The Well of Ascension",
+   "type": "Gra",
+   "world": "x1798544643201",
+   "worlds": [
+    "x1798544643201"
+   ],
+   "enD": "2026 r.",
+   "id": "n1798549632150"
+  },
+  {
+   "en": "Stormlight: War for Roshar",
+   "type": "Gra",
+   "world": "x1798544642839",
+   "worlds": [
+    "x1798544642839"
+   ],
+   "enX": "2027 r.",
+   "id": "n1798549650993"
+  },
+  {
+   "en": "Mistborn",
+   "type": "Film",
+   "world": "x1798544643201",
+   "worlds": [
+    "x1798544643201"
+   ],
+   "id": "n1798549879227"
+  },
+  {
+   "pl": "",
+   "en": "The Stormlight Archive",
+   "type": "Serial",
+   "world": "x1798544642839",
+   "worlds": [
+    "x1798544642839"
+   ],
+   "id": "n1798549924101"
+  }
+ ]
 }
