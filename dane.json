@@ -1,372 +1,8 @@
 {
  "format": "kroniki-cosmere",
  "version": 1,
- "updated": 1798315600000,
- "order": {
-  "pub": [
-   "fe",
-   "woa",
-   "wok",
-   "elantris",
-   "hoa",
-   "wb",
-   "es",
-   "aol",
-   "wor",
-   "sotd",
-   "sos",
-   "bom",
-   "sh",
-   "ed",
-   "au",
-   "ob",
-   "ds",
-   "row",
-   "tlm",
-   "tress",
-   "yumi",
-   "sun",
-   "wat1",
-   "wat2",
-   "iote",
-   "fod",
-   "gb1",
-   "rpg",
-   "deck",
-   "film",
-   "serial"
-  ],
-  "chr": [
-   "elantris",
-   "es",
-   "fe",
-   "woa",
-   "hoa",
-   "sh",
-   "wb",
-   "wok",
-   "wor",
-   "ed",
-   "ob",
-   "ds",
-   "row",
-   "wat1",
-   "wat2",
-   "aol",
-   "sos",
-   "bom",
-   "au",
-   "tlm",
-   "yumi",
-   "tress",
-   "sotd",
-   "sun",
-   "iote",
-   "fod",
-   "gb1",
-   "rpg",
-   "deck",
-   "film",
-   "serial"
-  ]
- },
- "items": [
-  {
-   "d0": false,
-   "d1": false,
-   "en": "The Alloy of Law",
-   "enD": "2011-11-08",
-   "pl": "Stop prawa",
-   "type": "Książka",
-   "world": "Scadrial",
-   "id": "aol"
-  },
-  {
-   "en": "Arcanum Unbounded",
-   "enD": "2016-11-22",
-   "pl": "Bezkres magii",
-   "type": "Książka",
-   "world": "Inne światy",
-   "id": "au"
-  },
-  {
-   "d1": false,
-   "en": "The Bands of Mourning",
-   "enD": "2016-01-26",
-   "pl": "Żałobne opaski",
-   "type": "Książka",
-   "world": "Scadrial",
-   "id": "bom"
-  },
-  {
-   "en": "Mistborn: The Deckbuilding Game",
-   "pl": "Mistborn: gra karciana (deckbuilding)",
-   "type": "Gra",
-   "world": "Scadrial",
-   "id": "deck"
-  },
-  {
-   "en": "Dawnshard",
-   "enD": "2020-11",
-   "pl": "Odprysk świtu",
-   "type": "Nowela",
-   "world": "Roshar",
-   "id": "ds"
-  },
-  {
-   "en": "Edgedancer",
-   "enD": "2016",
-   "pl": "Tancerka Krawędzi",
-   "type": "Nowela",
-   "world": "Roshar",
-   "id": "ed"
-  },
-  {
-   "d0": false,
-   "d1": false,
-   "d1798313547912": false,
-   "d2": false,
-   "d3": false,
-   "en": "Elantris",
-   "enD": "2005-04-21",
-   "o0": false,
-   "o1": false,
-   "o1798313547912": false,
-   "o2": false,
-   "o3": false,
-   "pl": "Elantris",
-   "type": "Książka",
-   "world": "Sel",
-   "id": "elantris"
-  },
-  {
-   "d0": false,
-   "d1": false,
-   "en": "The Emperor's Soul",
-   "enD": "2012",
-   "pl": "Dusza cesarza",
-   "type": "Nowela",
-   "world": "Sel",
-   "id": "es"
-  },
-  {
-   "d0": false,
-   "d1": false,
-   "en": "Mistborn: The Final Empire",
-   "enD": "2006-07-17",
-   "o1": false,
-   "pl": "Z mgły zrodzony",
-   "type": "Książka",
-   "world": "Scadrial",
-   "id": "fe"
-  },
-  {
-   "en": "Mistborn film (Apple TV)",
-   "pl": "Film Mistborn (Apple TV)",
-   "type": "Film",
-   "world": "Scadrial",
-   "id": "film"
-  },
-  {
-   "en": "The Fires of December",
-   "enD": "2026-10-06",
-   "type": "Książka",
-   "world": "Inne światy",
-   "id": "fod"
-  },
-  {
-   "en": "Ghostbloods, Book 1",
-   "enX": "2028-12",
-   "pl": "Ghostbloods, tom 1 (Mistborn, era 3)",
-   "type": "Książka",
-   "world": "Scadrial",
-   "id": "gb1"
-  },
-  {
-   "d0": false,
-   "d1": false,
-   "d2": false,
-   "en": "The Hero of Ages",
-   "enD": "2008-10-14",
-   "o2": false,
-   "pl": "Bohater wieków",
-   "type": "Książka",
-   "world": "Scadrial",
-   "id": "hoa"
-  },
-  {
-   "en": "Isles of the Emberdark",
-   "pl": "Wyspy ciemnożaru",
-   "plX": "2026-11 (termin niepewny)",
-   "type": "Książka",
-   "world": "Inne światy",
-   "id": "iote"
-  },
-  {
-   "en": "Oathbringer",
-   "enD": "2017-11-14",
-   "pl": "Dawca przysięgi",
-   "type": "Książka",
-   "world": "Roshar",
-   "id": "ob"
-  },
-  {
-   "en": "Rhythm of War",
-   "enD": "2020-11-17",
-   "pl": "Rytm wojny",
-   "type": "Książka",
-   "world": "Roshar",
-   "id": "row"
-  },
-  {
-   "d1": false,
-   "en": "Cosmere RPG",
-   "o1": false,
-   "pl": "Cosmere RPG",
-   "type": "Gra",
-   "world": "Roshar",
-   "id": "rpg"
-  },
-  {
-   "en": "The Stormlight Archive series (Apple TV)",
-   "pl": "Serial Archiwum Burzowego Światła (Apple TV)",
-   "type": "Serial",
-   "world": "Roshar",
-   "id": "serial"
-  },
-  {
-   "d1": false,
-   "en": "Mistborn: Secret History",
-   "enD": "2016-01",
-   "pl": "Tajna historia",
-   "type": "Nowela",
-   "world": "Scadrial",
-   "id": "sh"
-  },
-  {
-   "d1": false,
-   "en": "Shadows of Self",
-   "enD": "2015-10-06",
-   "pl": "Cienie tożsamości",
-   "type": "Książka",
-   "world": "Scadrial",
-   "id": "sos"
-  },
-  {
-   "d1": false,
-   "en": "Sixth of the Dusk",
-   "enD": "2014",
-   "pl": "Szósty ze zmierzchu",
-   "type": "Nowela",
-   "world": "Inne światy",
-   "id": "sotd"
-  },
-  {
-   "en": "The Sunlit Man",
-   "enD": "2023-10",
-   "pl": "Słoneczny mąż",
-   "plD": "2023-11-08",
-   "type": "Książka",
-   "world": "Inne światy",
-   "id": "sun"
-  },
-  {
-   "en": "The Lost Metal",
-   "enD": "2022-11-15",
-   "pl": "Zaginiony metal",
-   "type": "Książka",
-   "world": "Scadrial",
-   "id": "tlm"
-  },
-  {
-   "en": "Tress of the Emerald Sea",
-   "enD": "2023-04",
-   "pl": "Warkocz ze Szmaragdowego Morza",
-   "type": "Książka",
-   "world": "Inne światy",
-   "id": "tress"
-  },
-  {
-   "en": "Wind and Truth",
-   "enD": "2024-12-06",
-   "pl": "Wiatr i prawda, część 1",
-   "plD": "2025-02-26",
-   "type": "Książka",
-   "world": "Roshar",
-   "id": "wat1"
-  },
-  {
-   "en": "Wind and Truth (PL: part 2)",
-   "enD": "2024-12-06",
-   "pl": "Wiatr i prawda, część 2",
-   "plD": "2025-05-21",
-   "type": "Książka",
-   "world": "Roshar",
-   "id": "wat2"
-  },
-  {
-   "d0": false,
-   "d1": false,
-   "en": "Warbreaker",
-   "enD": "2009-06-09",
-   "pl": "Rozjemca",
-   "type": "Książka",
-   "world": "Nalthis",
-   "id": "wb"
-  },
-  {
-   "d0": false,
-   "d1": false,
-   "en": "The Well of Ascension",
-   "enD": "2007-08-21",
-   "enX": "",
-   "pl": "Studnia wstąpienia",
-   "plD": "",
-   "plX": "",
-   "type": "Książka",
-   "world": "Scadrial",
-   "id": "woa"
-  },
-  {
-   "d0": false,
-   "d1": false,
-   "en": "The Way of Kings",
-   "enD": "2010-08-31",
-   "pl": "Droga królów",
-   "type": "Książka",
-   "world": "Roshar",
-   "id": "wok"
-  },
-  {
-   "d1": false,
-   "en": "Words of Radiance",
-   "enD": "2014-03-04",
-   "enX": "",
-   "pl": "Słowa światłości",
-   "plD": "",
-   "plX": "",
-   "type": "Książka",
-   "world": "Roshar",
-   "id": "wor"
-  },
-  {
-   "en": "Yumi and the Nightmare Painter",
-   "enD": "2023-07",
-   "pl": "Yumi i malarz koszmarów",
-   "plD": "2023-07-26",
-   "type": "Książka",
-   "world": "Inne światy",
-   "id": "yumi"
-  }
- ],
+ "updated": 1798545513700,
  "config": {
-  "labels": {},
-  "look": {
-   "bg": "#0d1124",
-   "card": "#171d39",
-   "gold": "#e2b55c",
-   "storm": "#79d6ff"
-  },
   "people": [
    {
     "id": 0,
@@ -385,23 +21,105 @@
     "name": "Natalia"
    }
   ],
+  "worlds": [
+   {
+    "id": "x1798544638105",
+    "name": "Ashyn",
+    "color": "#adb45b"
+   },
+   {
+    "id": "x1798544640330",
+    "name": "Braize",
+    "color": "#70263e"
+   },
+   {
+    "id": "x1798544640790",
+    "name": "Canticle",
+    "color": "#cd5b2d"
+   },
+   {
+    "id": "x1798544641157",
+    "name": "Dhatri",
+    "color": "#4c4169"
+   },
+   {
+    "id": "x1798544641520",
+    "name": "First of the Sun",
+    "color": "#2e8b73"
+   },
+   {
+    "id": "x1798544641795",
+    "name": "Komashi",
+    "color": "#8f5bb5"
+   },
+   {
+    "id": "x1798544642157",
+    "name": "Lumar",
+    "color": "#238957"
+   },
+   {
+    "id": "x1798544642440",
+    "name": "Nalthis",
+    "color": "#e14e97"
+   },
+   {
+    "id": "x1798544642839",
+    "name": "Roshar",
+    "color": "#3f9fe0"
+   },
+   {
+    "id": "x1798544643201",
+    "name": "Scadrial",
+    "color": "#c2604a"
+   },
+   {
+    "id": "x1798544643623",
+    "name": "Sel",
+    "color": "#87ae4b"
+   },
+   {
+    "id": "x1798544643956",
+    "name": "Taldain",
+    "color": "#e8be4a"
+   },
+   {
+    "id": "x1798544644342",
+    "name": "Threnody",
+    "color": "#2b414f"
+   },
+   {
+    "id": "x1798544644730",
+    "name": "UTol",
+    "color": "#30b9be"
+   },
+   {
+    "id": "x1798544645001",
+    "name": "Yolen",
+    "color": "#bebeb1"
+   },
+   {
+    "id": "x1798544645453",
+    "name": "Others",
+    "color": "#7d848c"
+   }
+  ],
   "statuses": [
    {
     "color": "#e2b55c",
     "id": "o",
-    "name": "Mam"
+    "name": "Zdobyte"
    },
    {
     "color": "#79d6ff",
     "id": "d",
-    "name": "Poznane"
+    "name": "Zbadane"
    }
   ],
   "types": [
    {
     "b": {
      "d": "Przeczytane",
-     "o": "Mam"
+     "o": "Posiadane"
     },
     "id": "Książka",
     "name": "Książka"
@@ -409,7 +127,7 @@
    {
     "b": {
      "d": "Przeczytane",
-     "o": "Mam"
+     "o": "Posiadane"
     },
     "id": "Nowela",
     "name": "Nowela"
@@ -417,15 +135,15 @@
    {
     "b": {
      "d": "Przeczytane",
-     "o": "Mam"
+     "o": "Posiadane"
     },
     "id": "Komiks",
     "name": "Komiks"
    },
    {
     "b": {
-     "d": "Zagrane",
-     "o": "Mam"
+     "d": "Rozegrane",
+     "o": "Posiadane"
     },
     "id": "Gra",
     "name": "Gra"
@@ -447,32 +165,24 @@
     "name": "Serial"
    }
   ],
-  "worlds": [
-   {
-    "color": "#c2604a",
-    "id": "Scadrial",
-    "name": "Scadrial"
-   },
-   {
-    "color": "#3f9fe0",
-    "id": "Roshar",
-    "name": "Roshar"
-   },
-   {
-    "color": "#d8a93f",
-    "id": "Sel",
-    "name": "Sel"
-   },
-   {
-    "color": "#b665c9",
-    "id": "Nalthis",
-    "name": "Nalthis"
-   },
-   {
-    "color": "#4fbf9a",
-    "id": "Inne światy",
-    "name": "Inne światy"
-   }
-  ]
- }
+  "labels": {
+   "app": "Kroniki Cosmere",
+   "langPl": "Tytuły: Polskie",
+   "langEn": "Tytuły: Angielskie",
+   "sortPub": "Kolejność wg. wydawania",
+   "sortChr": "Kolejność wg. chronologii",
+   "mapAll": "Cała mapa"
+  },
+  "look": {
+   "bg": "#0d1124",
+   "card": "#171d39",
+   "gold": "#e2b55c",
+   "storm": "#79d6ff"
+  }
+ },
+ "order": {
+  "pub": [],
+  "chr": []
+ },
+ "items": []
 }
